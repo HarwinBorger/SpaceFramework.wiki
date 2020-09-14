@@ -1,1 +1,1 @@
-Welcome to the SpaceFramework wiki!
+You can find documentation on https://docs.spaceframework.dev
